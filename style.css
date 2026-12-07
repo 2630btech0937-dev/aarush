@@ -1,0 +1,120 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+/* Navbar */
+header {
+  background-color: black;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+#theme-btn {
+  margin-left: 15px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Home section */
+.hero {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  background-color: orange;
+  color: black;
+  padding: 10px 25px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 50px 30px;
+  text-align: center;
+}
+
+section h2 {
+  margin-bottom: 20px;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.gallery img:hover {
+  opacity: 0.7;
+}
+
+/* Contact form */
+#contact input,
+#contact textarea {
+  display: block;
+  width: 300px;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Dark mode (added by JavaScript) */
+body.dark {
+  background-color: #222;
+  color: white;
+}
